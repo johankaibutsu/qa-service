@@ -8,7 +8,6 @@ env/
 venv/
 
 # Generated Data
-persisted_data/
 data/industrial-safety-pdfs/
 
 #MacOS
