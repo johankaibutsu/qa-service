@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "question": "What is a safety light curtain?"
+    },
+    {
+        "id": 2,
+        "question": "How do you protect workers from moving machine parts?"
+    },
+    {
+        "id": 3,
+        "question": "What are the requirements for an emergency stop button?"
+    },
+    {
+        "id": 4,
+        "question": "Describe the lockout/tagout procedure."
+    },
+    {
+        "id": 5,
+        "question": "What is a presence sensing device?"
+    },
+    {
+        "id": 6,
+        "question": "What are the safety regulations for industrial robots?"
+    },
+    {
+        "id": 7,
+        "question": "How can machine risk be assessed?"
+    },
+    {
+        "id": 8,
+        "question": "What are the safety regulations for nuclear reactors?"
+    }
+]
