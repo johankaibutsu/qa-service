@@ -23,21 +23,18 @@ The core of the project is a FastAPI server that provides an `/ask` endpoint, wh
     cd <your-repo-name>
     ```
 
-2.  **Unzip PDF Documents**:
-    Unzip `industrial-safety-pdfs.zip` contents into the `data/industrial-safety-pdfs/` directory.
-
-3.  **Create a Virtual Environment**:
+2.  **Create a Virtual Environment**:
     ```bash
     python -m venv venv
     source venv/bin/activate  # On Windows: venv\Scripts\activate
     ```
 
-4.  **Install Dependencies**:
+3.  **Install Dependencies**:
     ```bash
     pip install -r requirements.txt
     ```
 
-5.  **Download SpaCy Model**:
+4.  **Download SpaCy Model**:
     This is required for sentence splitting during answer citation.
     ```bash
     python -m spacy download en_core_web_sm
